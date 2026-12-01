@@ -201,6 +201,7 @@ For software tools developed specifically for meshtastic but probably require ru
 - [Meshtastic-Matrix-Relay](https://github.com/geoffwhittington/meshtastic-matrix-relay) - Meshtastic to Matrix Relay
 - [Meshmonitor](https://meshmonitor.org/) - A powerful web application for monitoring Meshtastic nodes over IP with real-time updates, interactive maps, and comprehensive network analytics.
 - [MeshSight](https://ranfty.github.io/meshsight/) - Terrain-aware RF coverage planner for mapping predicted LoRa signal reach before deploying nodes.
+- [Waveshed](https://waveshed.io/simulate) - Free browser tool for terrain line-of-sight and RF coverage maps, for siting nodes before deploying them.
 - [MeshSat](https://github.com/meshsat/meshsat) - Bridges a Meshtastic mesh out to the wider world when there is no internet: Iridium satellite (RockBLOCK 9603 SBD and 9704 IMT), cellular SMS, APRS/AX.25, TAK (CoT XML), MQTT and webhooks, with rule-based routing, a delivery queue and a built-in web dashboard. Runs as a Docker container on a Raspberry Pi.
 - [RepeaterTastic](https://github.com/ScotMesh/RepeaterTastic) - Host multiple virtual Meshtastic nodes on a single LoRa modem, with separate identities, channels and node numbers. Includes a web UI, repeater functionality, MQTT, plugins and support for multiple radios.
 - [Malla](https://github.com/zenitraM/malla) - Self-hosted web analyzer for Meshtastic networks built on MQTT data, with map-based node visualization, messaging, telemetry and network monitoring.
@@ -227,6 +228,7 @@ Is it software, but not for a server? For you, your phone or your computer? You 
 - [Meshtastic Plugin for Pidgin](https://github.com/dadecoza/pidgin-meshtastic) - A plugin to enable you to use Meshtastic with Pidgin (a multiplatform chat client)
 - [MeshStation](https://github.com/IronGiu/MeshStation) - Multi-platform SDR analyzer and desktop GUI for decoding and visualizing Meshtastic traffic using RTL-SDR or other SDR hardware
 - [Red Grid MGRS](https://redgridtactical.com/mgrs) - Offline MGRS/tactical-map navigator (iOS/Android) that shows Meshtastic node positions with grid, bearing, and distance over BLE. No accounts, no tracking.
+- [RF-Propagation Plugin for QGIS](https://plugins.qgis.org/plugins/waveshed/) - Plugin for QGIS allowing to compute signal propagation for your nodes. On your Computer, multiple TX.
 - [WeatherStation2Meshtastic](https://github.com/iz0kew/WeatherStation2Meshtastic) by IZ0KEW - Modular ESP32-S3 (Heltec WiFi LoRa 32 V3/V4) firmware that decodes 868 MHz weather sensors (Fine Offset/Ecowitt, Bresser, LaCrosse) and bridges them to Meshtastic as native telemetry, with OLED display and automatic bulletins.
 - [ShackScreen](https://github.com/maxhayim/ShackScreen) - Free, open-source launcher dashboard for Android TV, Google TV, Fire TV and tablets. Shows recent Meshtastic and MeshCore messages from a MeshMonitor server on the TV, and opens MeshMap, MeshCore Map, MeshMonitor or your own node full screen.
 
