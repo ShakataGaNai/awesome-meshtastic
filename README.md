@@ -222,6 +222,7 @@ Is it software, but not for a server? For you, your phone or your computer? You 
 - [Meshtastic python scripts by N7IW](https://github.com/N7IW/Meshtastic) - Various Meshtastic python scripts for experimentation
 - [Meshlink](https://github.com/Murturtle/MeshLink) - Send messages and packet info to and from Discord
 - [MeshTenna](https://github.com/OE3JGW/MeshTenna) - Windows/Android app for comparing the performance of different antennas and locations
+- [RF element Antenna Selector](https://www.rfelement.com/antenna-selector.html) - Free web tool that sizes the required antenna gain from a link budget and returns matching antennas for your site
 - [MeshSense](https://affirmatech.com/meshsense) - Windows/Mac/Linux app for using a node over Wi-Fi or Bluetooth
 - [Meshtastic Visualizer](https://github.com/antlas0/meshtastic_visualizer) - Python PyQT desktop app to interface with local nodes, or subscribing to MQTT servers
 - [Meshtastic Plugin for Pidgin](https://github.com/dadecoza/pidgin-meshtastic) - A plugin to enable you to use Meshtastic with Pidgin (a multiplatform chat client)
