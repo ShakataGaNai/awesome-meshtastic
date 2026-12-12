@@ -162,6 +162,7 @@ A collection of useful guides and getting started information for the new Meshta
 - [Meshtastic RF Connector Types](https://pole1.co.uk/blog/5/) - Visual dictionary of RF connector types commonly found on Meshtastic radios and antennas. Many detailed macro photos.
 - [Meshtastic Quick-Start Video Guide (iOS)](https://www.youtube.com/watch?v=IoaoYbrdtlU) - Short video showing radio setup and basic functions on iOS App
 - [Disaster Comms with Meshtastic + MeshCore](https://pamfinds.com/guides/disaster-comms-meshtastic-meshcore/) - Guide to surviving infrastructure meltdown with a 3-node household kit (base station, go-bag node with GPS, solar relay). Covers hardware selection, pre-event configuration, range realities, power budgeting, and the Meshtastic vs MeshCore tradeoff.
+- ["Meshtastic: off-grid texting on $30 radios" by grep.tips](https://www.grep.tips/articles/meshtastic-off-grid-texting) - Beginner explainer covering managed flooding and the three-hop default, why the default channel is readable by anyone in range, first-node cost, and typical range.
 
 ## Maps and Diagnostics
 
